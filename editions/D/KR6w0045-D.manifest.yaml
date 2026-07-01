@@ -1,0 +1,66 @@
+canonical_identifier: bkk:krp/KR6w0045/D/v1
+canonical_location: https://kanripo.org/bkk/KR6w0045/D/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 禪門偈（前殘）
+  identifiers:
+    krp: KR6w0045
+    cbeta: D45n8915
+    cbeta_old_id: D45n8915
+    authorityid: CA0008044
+    json_key: D8915
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D45/D45n8915.xml
+    old_id: D45n8915
+  edition:
+    short: D
+assets:
+  parts:
+  - {seq: 1, filename: KR6w0045_001-D.yaml, hash: 'sha256:0137d53481e6051376ac3891160a3c088cc5a9987115dfe7c9818e821d8476b7'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6w0045_001-D.markers.yaml, hash: 'sha256:a15456a7dc2c53a5dd29628974105ef231ac7ab673fe894ae02b49e61351c70e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6w0045_D_001-juan-start
+    span:
+    - body
+    - 0
+    - 2109
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0045_D_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 偈言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0045_D_001-mulu-2
+    span:
+    - body
+    - 1094
+    - 1094
+  label: 嘆眾生貪嗔癡雜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0045_D_001-mulu-3
+    span:
+    - body
+    - 1720
+    - 1720
+  label: 居山淨坐學
+  type: mulu
+  level: 1
+hash: sha256:80387803108eaf96405dbb68c3e8973188fd49b29a0dce45764d5819010105c8
