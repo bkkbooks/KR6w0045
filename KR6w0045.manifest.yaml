@@ -18,9 +18,9 @@ editions:
 - short: D
 assets:
   parts:
-  - {seq: 1, filename: KR6w0045_001.yaml, hash: 'sha256:85930bfc49961b6e5782974e12656b0d5f7f744e7a3e826b467f190de5ad43a8'}
+  - {seq: 1, filename: KR6w0045_001.yaml, hash: 'sha256:0137d53481e6051376ac3891160a3c088cc5a9987115dfe7c9818e821d8476b7'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6w0045_001.markers.yaml, hash: 'sha256:836164bafeb4e013a860d54e400bab056ed25bc110084c1184da3242ac5f5870'}
+  - {seq: 1, role: markers, filename: assets/KR6w0045_001.markers.yaml, hash: 'sha256:0f31c068161d41ab6cfb7994b9c29db9d06182d48c14e5edaa7b1c6fedd473a4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -62,7 +62,4 @@ table_of_contents:
   label: 居山淨坐學
   type: mulu
   level: 1
-hash: sha256:fbcd802a04e1c969109eb272d81a7c93fedca80ef37498e2fd36543baee34045
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:038b3bc020ae28927b46666d1c394c757878501206be51567dbe0369977c4606
